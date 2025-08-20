@@ -25,3 +25,4 @@
   pip install ultralytics opencv-python mysql-connector-python kafka-python
 # yolo_commodity_detect
 # yolo_commodity_detect
+# yolo_commodity_detect
